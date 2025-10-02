@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: #fff;
+  text-align: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.atm-container {
+  background: #1c1c1c;
+  padding: 25px;
+  border-radius: 15px;
+  width: 400px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #ffcc00;
+}
+
+input {
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.btns button, .logout {
+  margin: 8px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.btns button:nth-child(1) { background: #4caf50; color: white; }
+.btns button:nth-child(2) { background: #f44336; color: white; }
+.btns button:nth-child(3) { background: #2196f3; color: white; }
+.btns button:nth-child(4) { background: #ff9800; color: white; }
+.logout { background: #9c27b0; color: white; width: 100%; }
+
+#message { margin-top: 10px; color: #ffeb3b; }
+
+#history {
+  background: #333;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 15px;
+  text-align: left;
+}
+#history ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+#history li {
+  margin: 5px 0;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ATM Simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="atm-container">
+    <h1>🏧 ATM Simulation</h1>
+
+    <!-- PIN Screen -->
+    <div id="pin-screen">
+      <p>Enter your 4-digit PIN</p>
+      <input type="password" id="pin-input" maxlength="4">
+      <button onclick="checkPIN()">Enter</button>
+      <p id="pin-message"></p>
+    </div>
+
+    <!-- Main ATM Screen -->
+    <div id="atm-screen" style="display:none;">
+      <h2>Welcome, User</h2>
+      <p>Balance: ₹<span id="balance">50000</span></p>
+
+      <input type="number" id="amount" placeholder="Enter amount">
+
+      <div class="btns">
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="withdraw()">Withdraw</button>
+        <button onclick="checkBalance()">Check Balance</button>
+        <button onclick="showHistory()">Mini Statement</button>
+      </div>
+
+      <p id="message"></p>
+
+      <!-- Transaction History -->
+      <div id="history" style="display:none;">
+        <h3>🧾 Mini Statement</h3>
+        <ul id="history-list"></ul>
+      </div>
+
+      <button class="logout" onclick="logout()">Eject Card</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
